@@ -195,3 +195,4 @@ revision/*
 # outputs from tests
 runs*/
 trained_models*
+outputs/
